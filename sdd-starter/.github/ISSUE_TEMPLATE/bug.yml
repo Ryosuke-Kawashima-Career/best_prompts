@@ -1,0 +1,21 @@
+name: Bug
+description: Open a bug work item
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Reproduction with sanitized inputs
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Regression check
+    validations:
+      required: true

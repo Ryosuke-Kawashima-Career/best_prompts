@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+/dev/workspace/*
+!/dev/workspace/README.md
+/dev/output/*/
+

@@ -1,0 +1,21 @@
+name: Investigation
+description: Open a investigation work item
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Available evidence
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Decision this informs
+    validations:
+      required: true

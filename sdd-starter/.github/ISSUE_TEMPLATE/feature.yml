@@ -1,0 +1,21 @@
+name: Feature
+description: Open a feature work item
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: Outcome and spec path
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: Scope and dependencies
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: Acceptance examples
+    validations:
+      required: true
